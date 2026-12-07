@@ -1,0 +1,13 @@
+title: Tia Projesi
+baseurl: ""
+url: ""
+markdown: kramdown
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default, lang: tr }
+  - scope: { path: "en" }
+    values: { lang: en }
+
+exclude:
+  - README.md

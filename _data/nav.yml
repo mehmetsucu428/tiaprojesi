@@ -1,0 +1,20 @@
+tr:
+  home: /
+  lang_label: English
+  privacy_label: Gizlilik Politikası
+  privacy_url: /Gizlilik-Politikasi/
+  items:
+    - { key: apps, label: Uygulamalar / Oyunlar, url: /uygulamalar/ }
+    - { key: projects, label: Projelerimiz, url: /projelerimiz/ }
+    - { key: about, label: Hakkımızda, url: /hakkimizda/ }
+    - { key: contact, label: İletişim, url: /iletisim/ }
+en:
+  home: /en/
+  lang_label: Türkçe
+  privacy_label: Privacy Policy
+  privacy_url: /en/Privacy-Policy/
+  items:
+    - { key: apps, label: Apps / Games, url: /en/apps/ }
+    - { key: projects, label: Projects, url: /en/projects/ }
+    - { key: about, label: About Us, url: /en/about/ }
+    - { key: contact, label: Contact, url: /en/contact/ }

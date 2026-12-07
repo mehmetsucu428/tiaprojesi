@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+{% assign nav = site.data.nav[page.lang] %}
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{% if page.lang == 'en' %}Tia Project{% else %}Tia Projesi{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: 'Tia Projesi' }}">
+  <link rel="icon" type="image/png" href="{{ '/assets/favicon.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="{{ nav.home | relative_url }}">
+        <img src="{{ '/assets/logo.png' | relative_url }}" alt="" width="34" height="34">
+        <span>{% if page.lang == 'en' %}Tia Project{% else %}Tia Projesi{% endif %}</span>
+      </a>
+      <a class="lang" href="{{ page.alt | default: nav.home | relative_url }}" hreflang="{% if page.lang == 'en' %}tr{% else %}en{% endif %}">{{ nav.lang_label }}</a>
+    </div>
+    <nav class="menu">
+      {% for item in nav.items %}
+      <a href="{{ item.url | relative_url }}"{% if page.nav == item.key %} class="active" aria-current="page"{% endif %}>{{ item.label }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+
+  <main class="content">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    © 2026 {% if page.lang == 'en' %}Tia Project{% else %}Tia Projesi{% endif %} · <a href="{{ nav.privacy_url | relative_url }}">{{ nav.privacy_label }}</a>
+  </footer>
+</body>
+</html>
