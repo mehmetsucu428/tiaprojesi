@@ -1,0 +1,15 @@
+{% if page.lang == 'en' %}{% assign base = '/en/apps/' %}{% else %}{% assign base = '/uygulamalar/' %}{% endif %}
+{% assign apps = site.data.apps | where: 'type', 'app' %}
+{% assign games = site.data.apps | where: 'type', 'game' %}
+<section class="app-group">
+  <h2>{% if page.lang == 'en' %}Apps{% else %}Uygulamalar{% endif %}</h2>
+  <div class="app-grid">
+    {% for a in apps %}{% include app-card.html app=a base=base %}{% endfor %}
+  </div>
+</section>
+<section class="app-group">
+  <h2>{% if page.lang == 'en' %}Games{% else %}Oyunlar{% endif %}</h2>
+  <div class="app-grid">
+    {% for a in games %}{% include app-card.html app=a base=base %}{% endfor %}
+  </div>
+</section>

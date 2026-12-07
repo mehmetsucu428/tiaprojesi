@@ -1,0 +1,182 @@
+# Uygulama ve oyun listesi.
+# Yeni bir ürün eklemek için bir blok kopyalayıp düzenleyin,
+# görselleri assets/apps/<slug>/ klasörüne koyun ve
+# uygulamalar/<slug>/ ile en/apps/<slug>/ sayfalarını ekleyin.
+#
+# type:   app (Uygulamalar) | game (Oyunlar)
+# status: live (yayında) | soon (yakında)
+# shots:  "lang" → tr-1.jpg / en-1.jpg ... ; "all" → 1.jpg ... (iki dilde aynı)
+
+- slug: encards
+  name: EnCards
+  type: app
+  status: live
+  appstore: https://apps.apple.com/app/encards/id6829363218
+  shots: all
+  shot_count: 3
+  tr:
+    tagline: İngilizce kelime kartları
+    summary: A1'den C2'ye kadar seviyelere ayrılmış kartlarla İngilizce kelime öğrenin.
+    about: EnCards, İngilizce kelimeleri Avrupa Dilleri Ortak Çerçevesi'ne (CEFR) göre A1'den C2'ye kadar seviyelere ayrılmış kartlarla öğretir. Kartı çevirin, anlamını görün, telaffuzunu dinleyin ve öğrendiklerinizi kısa testlerle pekiştirin.
+    features:
+      - A1–C2 seviyelerinde kelime kartları
+      - Telaffuz, favoriler ve öğrenilen kelimeler
+      - Kısa testlerle tekrar
+      - Haftalık hatırlatıcılar
+      - Apple Watch uygulaması
+    platforms: iPhone, iPad, Apple Watch
+  en:
+    tagline: English vocabulary flashcards
+    summary: Learn English vocabulary with flashcards sorted by level, from A1 to C2.
+    about: EnCards teaches English vocabulary with flashcards sorted by the Common European Framework (CEFR) levels, from A1 to C2. Flip a card, see its meaning, hear how it is pronounced and reinforce what you learn with short quizzes.
+    features:
+      - Flashcards from level A1 to C2
+      - Pronunciation, favorites and learned words
+      - Short quizzes for review
+      - Weekly reminders
+      - Apple Watch app
+    platforms: iPhone, iPad, Apple Watch
+
+- slug: altitude-plus
+  name: Altitude Plus
+  type: app
+  status: live
+  appstore: https://apps.apple.com/app/altitude-plus/id1582292545
+  shots: lang
+  shot_count: 3
+  tr:
+    tagline: Rakım, hız ve rota profili
+    summary: Rakımınızı ve hızınızı görün, yola çıkmadan önce ne kadar tırmanacağınızı öğrenin.
+    about: Altitude Plus, rakımınızı, hızınızı ve konumunuzu harita üzerinde gösterir. Haritada herhangi bir noktanın yüksekliğini öğrenebilir, rotaları yükseklik profiline göre karşılaştırabilir ve sürüş modunda önünüzdeki yokuşları önceden görebilirsiniz.
+    features:
+      - Barometreyle hassas rakım, canlı hız
+      - Haritadaki her noktanın yüksekliği ve deniz derinliği
+      - Yükseklik profilli rotalar, en az tırmanışlı rota
+      - Sürüş modu, Canlı Etkinlik ve CarPlay
+      - Apple Watch uygulaması, iCloud ile eşitlenen favoriler
+    platforms: iPhone, iPad, Apple Watch
+  en:
+    tagline: Altitude, speed and route climbs
+    summary: See your altitude and speed, and know how much you'll climb before you set off.
+    about: Altitude Plus shows your altitude, speed and position on a map. Check the elevation of any point, compare routes by their elevation profile and, in drive mode, see every climb on the road ahead before you reach it.
+    features:
+      - Precise barometric altitude and live speed
+      - Elevation and sea depth for any point on the map
+      - Routes with elevation profiles and the least-climbing option
+      - Drive mode, Live Activity and CarPlay
+      - Apple Watch app and favorites synced with iCloud
+    platforms: iPhone, iPad, Apple Watch
+
+- slug: hi-kitty
+  name: Hi Kitty
+  type: game
+  status: soon
+  shots: all
+  shot_count: 3
+  tr:
+    tagline: Yavru kedileri eve getir
+    summary: Parmağınla toprağa yol çiz, yumağı yuvarla, anne kediyi yavrularına kavuştur.
+    about: Yavrularını kaybeden anne kedinin tek umudu pembe bir yün yumak ve sensin. Parmağınla toprağa yollar çiz; yumak, üstündeki kediyle birlikte bu yollardan yuvarlanır. Taşların, ağaçların ve derelerin arasından geç, bahçe hayvanlarından kaç ve kediyi yavrularına ulaştır.
+    features:
+      - Elle tasarlanmış 100 bahçe bölümü
+      - Gerçekçi top fiziği
+      - Kalas, balta, kazma, makas ve kalkan gibi araçlar
+      - iCloud ile ilerleme, Game Center
+      - Reklam yok
+    platforms: iPhone, iPad
+  en:
+    tagline: Bring her kittens home
+    summary: Draw paths in the earth, roll the yarn ball and lead the mother cat to her kittens.
+    about: A mother cat has lost her kittens, and her only way to reach them is a soft pink yarn ball – and you. Draw paths into the earth with your finger and the ball rolls along them with the cat on top. Guide her past stones, trees, streams and busy garden animals, all the way to her kittens.
+    features:
+      - 100 handmade garden levels
+      - Real ball physics
+      - Tools such as planks, an axe, a pickaxe, shears and a shield
+      - Progress via iCloud, Game Center
+      - No ads
+    platforms: iPhone, iPad
+
+- slug: hi-baby-games
+  name: Hi Baby Games
+  type: game
+  status: live
+  appstore: https://apps.apple.com/app/hi-baby-games/id1598086835
+  shots: lang
+  shot_count: 3
+  tr:
+    tagline: Bebekler ve küçük çocuklar için oyunlar
+    summary: 2–6 yaş için 35'ten fazla basit ve güvenli oyun.
+    about: Hi Baby Games, 2–6 yaş arası çocuklar için hazırlanmış 35'ten fazla basit oyundan oluşur. Reklam yoktur, dış bağlantı yoktur, hiçbir veri toplanmaz ve oyunlar internet olmadan oynanabilir.
+    features:
+      - 35'ten fazla basit oyun
+      - 2–6 yaş için
+      - Reklam ve dış bağlantı yok
+      - Veri toplanmaz
+      - İnternetsiz oynanır
+    platforms: iPhone, iPad
+  en:
+    tagline: Games for babies and toddlers
+    summary: More than 35 simple, safe games for ages 2 to 6.
+    about: Hi Baby Games is a set of more than 35 simple games for children aged 2 to 6. There are no ads and no outside links, no data is collected and every game works offline.
+    features:
+      - More than 35 simple games
+      - Made for ages 2 to 6
+      - No ads and no outside links
+      - No data collected
+      - Plays offline
+    platforms: iPhone, iPad
+
+- slug: math-math-4x4
+  name: Math Math 4x4
+  type: game
+  status: live
+  appstore: https://apps.apple.com/app/math-math-4x4/id1570634908
+  shots: lang
+  shot_count: 3
+  tr:
+    tagline: Dört işlem pratiği ve oyunları
+    summary: Kara tahta temalı zihinden aritmetik oyunu.
+    about: Math Math 4x4, kara tahta temalı bir zihinden aritmetik oyunudur. Dört işlemi Oyna, Meydan Oku ve Pratik modlarıyla çalışın. Hesap açmak gerekmez, reklam yoktur ve internet olmadan çalışır.
+    features:
+      - Dört işlem
+      - Oyna, Meydan Oku ve Pratik modları
+      - Yavaş yavaş zorlaşan bölümler
+      - Reklam ve hesap yok
+      - İnternetsiz oynanır
+    platforms: iPhone, iPad
+  en:
+    tagline: Arithmetic practice and games
+    summary: A mental arithmetic game with a chalkboard theme.
+    about: Math Math 4x4 is a mental arithmetic game with a chalkboard theme. Practise all four operations in Play, Challenge and Practice modes. No account is needed, there are no ads and it works offline.
+    features:
+      - All four operations
+      - Play, Challenge and Practice modes
+      - Levels that grow harder step by step
+      - No ads, no account
+      - Plays offline
+    platforms: iPhone, iPad
+
+- slug: hi-snake
+  name: Hi Snake
+  type: game
+  status: soon
+  shots: none
+  shot_count: 0
+  tr:
+    tagline: Yeni nesil yılan oyunu
+    summary: Klasik yılan oyununa sevimli ve modern bir bakış.
+    about: Hi Snake, klasik yılan oyununu sevimli bir çizgi film dünyasında yeniden yorumluyor. On farklı dünyada elle tasarlanmış bölümler, Arcade modu ve aynı cihazda arkadaşlarla oynanan yerel mod üzerinde çalışıyoruz.
+    features:
+      - 10 dünya, 100 bölüm
+      - Arcade modu
+      - Aynı cihazda 2–4 kişilik yerel mod
+    platforms: iPhone, iPad
+  en:
+    tagline: A new kind of snake game
+    summary: A cute, modern take on the classic snake game.
+    about: Hi Snake reimagines the classic snake game in a cute cartoon world. We are working on handmade levels across ten worlds, an Arcade mode and a local mode for playing with friends on the same device.
+    features:
+      - 10 worlds, 100 levels
+      - Arcade mode
+      - Local mode for 2–4 players on one device
+    platforms: iPhone, iPad

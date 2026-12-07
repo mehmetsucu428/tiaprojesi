@@ -1,0 +1,9 @@
+{% assign a = include.app %}{% assign t = a[page.lang] %}
+<a class="app-card" href="{{ include.base | append: a.slug | append: '/' | relative_url }}">
+  <img class="app-icon" src="{{ '/assets/apps/' | append: a.slug | append: '/icon.png' | relative_url }}" alt="" width="72" height="72" loading="lazy">
+  <span class="app-text">
+    <span class="app-name">{{ a.name }}{% if a.status == 'soon' %} <span class="badge">{% if page.lang == 'en' %}Coming soon{% else %}Yakında{% endif %}</span>{% endif %}</span>
+    <span class="app-tagline">{{ t.tagline }}</span>
+    <span class="app-summary">{{ t.summary }}</span>
+  </span>
+</a>

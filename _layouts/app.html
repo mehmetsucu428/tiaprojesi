@@ -1,0 +1,42 @@
+---
+layout: default
+---
+{% assign a = site.data.apps | where: 'slug', page.app | first %}{% assign t = a[page.lang] %}
+{% if page.lang == 'en' %}{% assign back = '/en/apps/' %}{% else %}{% assign back = '/uygulamalar/' %}{% endif %}
+<p class="back"><a href="{{ back | relative_url }}">← {% if page.lang == 'en' %}Apps / Games{% else %}Uygulamalar / Oyunlar{% endif %}</a></p>
+<header class="app-head">
+  <img class="app-icon" src="{{ '/assets/apps/' | append: a.slug | append: '/icon.png' | relative_url }}" alt="" width="112" height="112">
+  <div>
+    <h1>{{ a.name }}</h1>
+    <p class="app-tagline">{{ t.tagline }}</p>
+    {% if a.status == 'live' and a.appstore %}
+    <a class="store-badge" href="{{ a.appstore }}" rel="noopener">
+      <picture>
+        <source srcset="{{ '/assets/badges/appstore-' | append: page.lang | append: '-white.svg' | relative_url }}" media="(prefers-color-scheme: dark)">
+        <img src="{{ '/assets/badges/appstore-' | append: page.lang | append: '-black.svg' | relative_url }}" alt="{% if page.lang == 'en' %}Download on the App Store{% else %}App Store'dan indirin{% endif %}" height="44">
+      </picture>
+    </a>
+    {% else %}
+    <span class="badge big">{% if page.lang == 'en' %}Coming soon{% else %}Yakında{% endif %}</span>
+    {% endif %}
+  </div>
+</header>
+
+<div class="app-body">
+  <p class="app-about">{{ t.about }}</p>
+  <ul class="app-features">
+    {% for f in t.features %}<li>{{ f }}</li>{% endfor %}
+  </ul>
+  <p class="app-meta">{% if page.lang == 'en' %}Platforms{% else %}Platformlar{% endif %}: {{ t.platforms }}</p>
+</div>
+
+{% if a.shot_count > 0 %}
+<div class="shots">
+  {% for i in (1..a.shot_count) %}
+  {% if a.shots == 'lang' %}{% capture f %}{{ page.lang }}-{{ i }}.jpg{% endcapture %}{% else %}{% capture f %}{{ i }}.jpg{% endcapture %}{% endif %}
+  <img src="{{ '/assets/apps/' | append: a.slug | append: '/' | append: f | relative_url }}" alt="{{ a.name }} {{ i }}" width="600" height="1304" loading="lazy">
+  {% endfor %}
+</div>
+{% endif %}
+
+<p class="app-support">{% if page.lang == 'en' %}Questions or feedback? Write to us at{% else %}Soru ve önerileriniz için:{% endif %} <a href="mailto:{% if page.lang == 'en' %}info{% else %}iletisim{% endif %}@tiaprojesi.com">{% if page.lang == 'en' %}info{% else %}iletisim{% endif %}@tiaprojesi.com</a> · <a href="{{ site.data.nav[page.lang].privacy_url | relative_url }}">{{ site.data.nav[page.lang].privacy_label }}</a></p>
