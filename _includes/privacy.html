@@ -1,0 +1,39 @@
+{% comment %}
+  Çok dilli gizlilik politikası. Her dil _privacy/<kod>.md dosyasında durur.
+  include.default: sayfa ilk açıldığında gösterilecek dil (ör. "en", "tr").
+  Adresin sonuna #de gibi bir dil kodu eklenirse o dil açılır.
+{% endcomment %}
+{% assign langs = site.privacy | sort: "order" %}
+<div class="policy-lang">
+  <span aria-hidden="true">🌐</span>
+  <select id="policy-lang" aria-label="Language / Dil">
+    {% for l in langs %}<option value="{{ l.code }}"{% if l.code == include.default %} selected{% endif %}>{{ l.name }}</option>
+    {% endfor %}
+  </select>
+</div>
+
+{% for l in langs %}
+<section class="policy" id="policy-{{ l.code }}" lang="{{ l.code }}" dir="{{ l.dir | default: 'ltr' }}"{% unless l.code == include.default %} hidden{% endunless %}>
+  {{ l.content | markdownify }}
+  {% if l.note %}<p class="policy-note">{{ l.note }}</p>{% endif %}
+</section>
+{% endfor %}
+
+<script>
+  (function () {
+    var select = document.getElementById('policy-lang');
+    var codes = Array.prototype.map.call(select.options, function (o) { return o.value; });
+    function show(code) {
+      if (codes.indexOf(code) === -1) return;
+      document.querySelectorAll('.policy').forEach(function (s) { s.hidden = s.id !== 'policy-' + code; });
+      select.value = code;
+    }
+    var fromHash = location.hash.replace('#', '');
+    if (fromHash) show(fromHash);
+    select.addEventListener('change', function () {
+      show(select.value);
+      history.replaceState(null, '', '#' + select.value);
+    });
+    window.addEventListener('hashchange', function () { show(location.hash.replace('#', '')); });
+  })();
+</script>

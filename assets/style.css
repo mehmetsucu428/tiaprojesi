@@ -62,3 +62,17 @@ a:hover { text-decoration: underline; }
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; text-align: center; padding: 22px 20px 30px; }
 .site-footer a { color: var(--muted); }
 .site-footer a:hover { color: var(--text); }
+
+/* Privacy policy */
+.policy-lang { max-width: 720px; display: flex; align-items: center; gap: 8px; justify-content: flex-end; margin: -24px 0 8px; }
+.policy-lang select { font: inherit; font-size: 15px; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; }
+.policy { max-width: 720px; }
+.policy h2 { font-size: 20px; margin: 36px 0 8px; }
+.policy .updated { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+.policy .summary { border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; }
+.policy[dir="rtl"] .summary { border-left: 0; border-right: 3px solid var(--accent); padding: 4px 16px 4px 0; }
+.policy ul { padding-inline-start: 22px; }
+.policy li { margin: 4px 0; }
+.policy-note { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 16px; margin-top: 40px; }
+.policy h3 { font-size: 16px; margin: 20px 0 4px; }
+.policy h3 + p { margin-top: 0; }
