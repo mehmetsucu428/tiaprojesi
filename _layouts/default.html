@@ -19,12 +19,25 @@
       </a>
       <a class="lang" href="{{ page.alt | default: nav.home | relative_url }}" hreflang="{% if page.lang == 'en' %}tr{% else %}en{% endif %}">{{ nav.lang_label }}</a>
     </div>
-    <nav class="menu">
+    <button class="burger" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="{% if page.lang == 'en' %}Menu{% else %}Menü{% endif %}">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="site-menu">
       {% for item in nav.items %}
       <a href="{{ item.url | relative_url }}"{% if page.nav == item.key %} class="active" aria-current="page"{% endif %}>{{ item.label }}</a>
       {% endfor %}
     </nav>
   </header>
+  <script>
+    (function () {
+      var header = document.querySelector('.site-header');
+      var button = header.querySelector('.burger');
+      button.addEventListener('click', function () {
+        var open = header.classList.toggle('open');
+        button.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    })();
+  </script>
 
   <main class="content">
     {{ content }}
