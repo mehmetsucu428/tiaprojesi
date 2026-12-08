@@ -2,3 +2,6 @@
 lang: en
 alt: /
 ---
+<div class="app-grid home-grid">
+  {% for a in site.data.apps %}{% include app-card.html app=a base='/en/apps/' %}{% endfor %}
+</div>

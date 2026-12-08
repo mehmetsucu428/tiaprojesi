@@ -7,6 +7,90 @@
 # status: live (yayında) | soon (yakında)
 # shots:  "lang" → tr-1.jpg / en-1.jpg ... ; "all" → 1.jpg ... (iki dilde aynı)
 
+- slug: hi-kitty
+  name: Hi Kitty
+  type: game
+  status: soon
+  shots: all
+  shot_count: 3
+  tr:
+    tagline: Yavru kedileri eve getir
+    summary: Parmağınla toprağa yol çiz, yumağı yuvarla, anne kediyi yavrularına kavuştur.
+    about: Yavrularını kaybeden anne kedinin tek umudu pembe bir yün yumak ve sensin. Parmağınla toprağa yollar çiz; yumak, üstündeki kediyle birlikte bu yollardan yuvarlanır. Taşların, ağaçların ve derelerin arasından geç, bahçe hayvanlarından kaç ve kediyi yavrularına ulaştır.
+    features:
+      - Elle tasarlanmış 100 bahçe bölümü
+      - Gerçekçi top fiziği
+      - Kalas, balta, kazma, makas ve kalkan gibi araçlar
+      - iCloud ile ilerleme, Game Center
+      - Reklam yok
+    platforms: iPhone, iPad
+  en:
+    tagline: Bring her kittens home
+    summary: Draw paths in the earth, roll the yarn ball and lead the mother cat to her kittens.
+    about: A mother cat has lost her kittens, and her only way to reach them is a soft pink yarn ball – and you. Draw paths into the earth with your finger and the ball rolls along them with the cat on top. Guide her past stones, trees, streams and busy garden animals, all the way to her kittens.
+    features:
+      - 100 handmade garden levels
+      - Real ball physics
+      - Tools such as planks, an axe, a pickaxe, shears and a shield
+      - Progress via iCloud, Game Center
+      - No ads
+    platforms: iPhone, iPad
+
+- slug: hi-snake
+  name: Hi Snake
+  type: game
+  status: soon
+  shots: none
+  shot_count: 0
+  tr:
+    tagline: Yeni nesil yılan oyunu
+    summary: Klasik yılan oyununa sevimli ve modern bir bakış.
+    about: Hi Snake, klasik yılan oyununu sevimli bir çizgi film dünyasında yeniden yorumluyor. On farklı dünyada elle tasarlanmış bölümler, Arcade modu ve aynı cihazda arkadaşlarla oynanan yerel mod üzerinde çalışıyoruz.
+    features:
+      - 10 dünya, 100 bölüm
+      - Arcade modu
+      - Aynı cihazda 2–4 kişilik yerel mod
+    platforms: iPhone, iPad
+  en:
+    tagline: A new kind of snake game
+    summary: A cute, modern take on the classic snake game.
+    about: Hi Snake reimagines the classic snake game in a cute cartoon world. We are working on handmade levels across ten worlds, an Arcade mode and a local mode for playing with friends on the same device.
+    features:
+      - 10 worlds, 100 levels
+      - Arcade mode
+      - Local mode for 2–4 players on one device
+    platforms: iPhone, iPad
+
+- slug: hi-baby-games
+  name: Hi Baby Games
+  type: game
+  status: live
+  appstore: https://apps.apple.com/app/hi-baby-games/id1598086835
+  shots: lang
+  shot_count: 3
+  tr:
+    tagline: Bebekler ve küçük çocuklar için oyunlar
+    summary: 2–6 yaş için 35'ten fazla basit ve güvenli oyun.
+    about: Hi Baby Games, 2–6 yaş arası çocuklar için hazırlanmış 35'ten fazla basit oyundan oluşur. Reklam yoktur, dış bağlantı yoktur, hiçbir veri toplanmaz ve oyunlar internet olmadan oynanabilir.
+    features:
+      - 35'ten fazla basit oyun
+      - 2–6 yaş için
+      - Reklam ve dış bağlantı yok
+      - Veri toplanmaz
+      - İnternetsiz oynanır
+    platforms: iPhone, iPad
+  en:
+    tagline: Games for babies and toddlers
+    summary: More than 35 simple, safe games for ages 2 to 6.
+    about: Hi Baby Games is a set of more than 35 simple games for children aged 2 to 6. There are no ads and no outside links, no data is collected and every game works offline.
+    features:
+      - More than 35 simple games
+      - Made for ages 2 to 6
+      - No ads and no outside links
+      - No data collected
+      - Plays offline
+    platforms: iPhone, iPad
+
 - slug: encards
   name: EnCards
   type: app
@@ -67,65 +151,6 @@
       - Apple Watch app and favorites synced with iCloud
     platforms: iPhone, iPad, Apple Watch
 
-- slug: hi-kitty
-  name: Hi Kitty
-  type: game
-  status: soon
-  shots: all
-  shot_count: 3
-  tr:
-    tagline: Yavru kedileri eve getir
-    summary: Parmağınla toprağa yol çiz, yumağı yuvarla, anne kediyi yavrularına kavuştur.
-    about: Yavrularını kaybeden anne kedinin tek umudu pembe bir yün yumak ve sensin. Parmağınla toprağa yollar çiz; yumak, üstündeki kediyle birlikte bu yollardan yuvarlanır. Taşların, ağaçların ve derelerin arasından geç, bahçe hayvanlarından kaç ve kediyi yavrularına ulaştır.
-    features:
-      - Elle tasarlanmış 100 bahçe bölümü
-      - Gerçekçi top fiziği
-      - Kalas, balta, kazma, makas ve kalkan gibi araçlar
-      - iCloud ile ilerleme, Game Center
-      - Reklam yok
-    platforms: iPhone, iPad
-  en:
-    tagline: Bring her kittens home
-    summary: Draw paths in the earth, roll the yarn ball and lead the mother cat to her kittens.
-    about: A mother cat has lost her kittens, and her only way to reach them is a soft pink yarn ball – and you. Draw paths into the earth with your finger and the ball rolls along them with the cat on top. Guide her past stones, trees, streams and busy garden animals, all the way to her kittens.
-    features:
-      - 100 handmade garden levels
-      - Real ball physics
-      - Tools such as planks, an axe, a pickaxe, shears and a shield
-      - Progress via iCloud, Game Center
-      - No ads
-    platforms: iPhone, iPad
-
-- slug: hi-baby-games
-  name: Hi Baby Games
-  type: game
-  status: live
-  appstore: https://apps.apple.com/app/hi-baby-games/id1598086835
-  shots: lang
-  shot_count: 3
-  tr:
-    tagline: Bebekler ve küçük çocuklar için oyunlar
-    summary: 2–6 yaş için 35'ten fazla basit ve güvenli oyun.
-    about: Hi Baby Games, 2–6 yaş arası çocuklar için hazırlanmış 35'ten fazla basit oyundan oluşur. Reklam yoktur, dış bağlantı yoktur, hiçbir veri toplanmaz ve oyunlar internet olmadan oynanabilir.
-    features:
-      - 35'ten fazla basit oyun
-      - 2–6 yaş için
-      - Reklam ve dış bağlantı yok
-      - Veri toplanmaz
-      - İnternetsiz oynanır
-    platforms: iPhone, iPad
-  en:
-    tagline: Games for babies and toddlers
-    summary: More than 35 simple, safe games for ages 2 to 6.
-    about: Hi Baby Games is a set of more than 35 simple games for children aged 2 to 6. There are no ads and no outside links, no data is collected and every game works offline.
-    features:
-      - More than 35 simple games
-      - Made for ages 2 to 6
-      - No ads and no outside links
-      - No data collected
-      - Plays offline
-    platforms: iPhone, iPad
-
 - slug: math-math-4x4
   name: Math Math 4x4
   type: game
@@ -154,29 +179,4 @@
       - Levels that grow harder step by step
       - No ads, no account
       - Plays offline
-    platforms: iPhone, iPad
-
-- slug: hi-snake
-  name: Hi Snake
-  type: game
-  status: soon
-  shots: none
-  shot_count: 0
-  tr:
-    tagline: Yeni nesil yılan oyunu
-    summary: Klasik yılan oyununa sevimli ve modern bir bakış.
-    about: Hi Snake, klasik yılan oyununu sevimli bir çizgi film dünyasında yeniden yorumluyor. On farklı dünyada elle tasarlanmış bölümler, Arcade modu ve aynı cihazda arkadaşlarla oynanan yerel mod üzerinde çalışıyoruz.
-    features:
-      - 10 dünya, 100 bölüm
-      - Arcade modu
-      - Aynı cihazda 2–4 kişilik yerel mod
-    platforms: iPhone, iPad
-  en:
-    tagline: A new kind of snake game
-    summary: A cute, modern take on the classic snake game.
-    about: Hi Snake reimagines the classic snake game in a cute cartoon world. We are working on handmade levels across ten worlds, an Arcade mode and a local mode for playing with friends on the same device.
-    features:
-      - 10 worlds, 100 levels
-      - Arcade mode
-      - Local mode for 2–4 players on one device
     platforms: iPhone, iPad
