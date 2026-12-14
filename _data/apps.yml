@@ -40,27 +40,36 @@
   name: Hi Snake
   type: game
   status: soon
-  shots: none
-  shot_count: 0
+  shots: all
+  shot_count: 4
   tr:
     tagline: Yeni nesil yılan oyunu
-    summary: Klasik yılan oyununa sevimli ve modern bir bakış.
-    about: Hi Snake, klasik yılan oyununu sevimli bir çizgi film dünyasında yeniden yorumluyor. On farklı dünyada elle tasarlanmış bölümler, Arcade modu ve aynı cihazda arkadaşlarla oynanan yerel mod üzerinde çalışıyoruz.
+    summary: Bildiğin yılan oyunu, bugüne göre yeniden yapıldı.
+    about: Hi Snake, klasik yılan oyununun sade keyfini korur – ye, büyü, çarpma – ve her biri kendine özgü bir oyun kuralı getiren on el yapımı dünyaya taşır. Çayır Bahçesi'nden Bulut Krallığı'na uzanan maceraya ek olarak her pazartesi yenilenen meydan okumalar, sonsuz klasik mod, çevrim içi maçlar ve aynı cihazda arkadaşlarla oynanan parti modu seni bekliyor.
     features:
-      - 10 dünya, 100 bölüm
-      - Arcade modu
-      - Aynı cihazda 2–4 kişilik yerel mod
-    platforms: iPhone, iPad
+      - "Adventure: 10 dünyada 200 bölüm; yengeçler, bataklık, buz, lav, akıntı, portallar, karanlık, düğmeler ve kapılar"
+      - "Challenge: her pazartesi 100 yeni bölüm ve haftalık Game Center sıralaması"
+      - "Classic: kombolarla sonsuz yılan, rekorlar Game Center'da"
+      - "Online: aynı Wi-Fi'deki arkadaşlarla ya da Game Center ile dünyanın her yerinden oyuncularla"
+      - "Party: iPad'de 4, iPhone'da 2 kişiye kadar aynı cihazda"
+      - "1'den 100 yaşına kadar insanlar gibi oynayan 100 bot"
+      - Oyun kumandası desteği, Sakin Mod ve Yavaş Mod
+      - Reklam yok, takip yok, internetsiz oynanır
+    platforms: iPhone, iPad, Apple TV, Mac
   en:
-    tagline: A new kind of snake game
-    summary: A cute, modern take on the classic snake game.
-    about: Hi Snake reimagines the classic snake game in a cute cartoon world. We are working on handmade levels across ten worlds, an Arcade mode and a local mode for playing with friends on the same device.
+    tagline: A modern snake game
+    summary: The snake game you know, rebuilt for today.
+    about: Hi Snake keeps the simple joy of the classic – eat, grow, don't crash – and drops it into ten hand-crafted worlds, each with its own twist. Alongside an adventure that runs from Meadow Garden to Cloud Kingdom, there are new challenges every Monday, an endless classic mode, online matches and a party mode for friends on one device.
     features:
-      - 10 worlds, 100 levels
-      - Arcade mode
-      - Local mode for 2–4 players on one device
-    platforms: iPhone, iPad
-
+      - "Adventure: 200 levels across 10 worlds, with crabs, quicksand, ice, lava, currents, portals, darkness, switches and gates"
+      - "Challenge: 100 fresh levels every Monday and a weekly Game Center leaderboard"
+      - "Classic: endless snake with combos, high scores on Game Center"
+      - "Online: play friends on the same Wi-Fi or players worldwide through Game Center"
+      - "Party: up to 4 players on one iPad, 2 on iPhone"
+      - 100 bots that play like people from 1 to 100 years old
+      - Game controller support, Relaxed Mode and Slow Mode
+      - No ads, no tracking, plays offline
+    platforms: iPhone, iPad, Apple TV, Mac
 - slug: hi-baby-games
   name: Hi Baby Games
   type: game
